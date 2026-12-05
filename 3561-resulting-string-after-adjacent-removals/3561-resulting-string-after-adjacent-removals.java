@@ -1,25 +1,18 @@
 class Solution {
     public String resultingString(String s) {
-        ArrayDeque<Character> st=new ArrayDeque<>();
-        for(char ch:s.toCharArray()){
-            if(!st.isEmpty() && ch=='a' && st.peek()=='z'){
-                st.pop();
-                continue;
-            }
-            if(!st.isEmpty() && ch=='z' && st.peek()=='a'){
-                st.pop();
-                continue;
-            }
-            if(!st.isEmpty() && Math.abs(ch-st.peek())==1){
-                st.pop();
-                continue;
-            }
-            st.push(ch);
-        }
         StringBuilder result=new StringBuilder();
-        while(!st.isEmpty()){
-            result.append(st.pop());
+        for(char ch:s.toCharArray()){
+            if(result.length()<1){
+                result.append(ch);
+                continue;
+            }
+            int top=result.charAt(result.length()-1);
+            if(Math.abs(top-ch)==1 || (top=='a' && ch=='z') || (top=='z' && ch=='a')){
+                result.deleteCharAt(result.length()-1);
+                continue;
+            }
+            result.append(ch);
         }
-        return result.reverse().toString();
+        return result.toString();
     }
 }
