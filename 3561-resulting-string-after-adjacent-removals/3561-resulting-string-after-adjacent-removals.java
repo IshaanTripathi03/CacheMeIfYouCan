@@ -1,6 +1,6 @@
 class Solution {
     public String resultingString(String s) {
-        Stack<Character> st=new Stack<>();
+        ArrayDeque<Character> st=new ArrayDeque<>();
         for(char ch:s.toCharArray()){
             if(!st.isEmpty() && ch=='a' && st.peek()=='z'){
                 st.pop();
