@@ -1,6 +1,6 @@
 class Solution {
     List<String> result = new ArrayList<>();
-    List<Character>[] phone = new ArrayList[10];
+    static List<Character>[] phone = new ArrayList[10];
     void solve(int index, String digits, StringBuilder sb) {
         if (index == digits.length()) {
             result.add(sb.toString());
