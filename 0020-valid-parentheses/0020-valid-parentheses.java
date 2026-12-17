@@ -1,22 +1,14 @@
 class Solution {
     public boolean isValid(String s) {
-        Deque<Character> stack = new ArrayDeque<>();
+        Stack<Character> st = new Stack<>();
         for(char ch:s.toCharArray()){
-            if(ch=='(' || ch=='[' || ch=='{'){
-                stack.push(ch);
+            if(!st.isEmpty() &&( (st.peek()=='(' && ch==')') || (st.peek()=='{' && ch=='}') || (st.peek()=='[' && ch==']') )){
+                st.pop();
             }
             else{
-                if(stack.isEmpty()){
-                    return false;
-                }
-                else{
-                    char top=stack.pop();
-                    if((ch==')' && top!='(') || (ch=='}' && top!='{') || (ch==']' && top!='[')){
-                        return false;
-                    }
-                }
+                st.push(ch);
             }
         }
-        return stack.isEmpty();
+        return st.isEmpty();
     }
 }
