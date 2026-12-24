@@ -451,6 +451,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0231-power-of-two) |
 | [0263-ugly-number](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0523-continuous-subarray-sum) |
@@ -900,4 +901,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/IshaanTripathi03/CacheMeIfYouCan/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
